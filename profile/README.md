@@ -29,9 +29,9 @@ URL | Description
 ### Ground Support Equipment (GSE)
 URL | Description
 --- | ---:
-[trex](https://github.com/S2outh/trex) | T-Rex Antenna Tracking Software
 [south-database](https://github.com/S2outh/south-database) | A database service to ingress live telemetry data received via NATS into a QuestDB database
 [frontend-viewer](https://github.com/S2outh/frontend-viewer) | A simple GTK app for displaying a single webpage
+[trex](https://github.com/S2outh/trex) | T-Rex Antenna Tracking Software
 ### Device drivers
 URL | Description
 --- | ---:
@@ -48,9 +48,9 @@ URL | Description
 [south-common-ground](https://github.com/S2outh/south-common-ground) | Utilities and function common to the ground infrastructure of the south project
 [wfb-rs](https://github.com/S2outh/wfb-rs) | Rewriting wifibroadcast in Rust
 ### Other
-- [.github](https://github.com/S2outh/.github) Automatic Organization Navigation Menu
-- [umbilical-linux](https://github.com/S2outh/umbilical-linux) CAN-NATS translation layer that emulates the functionality of the umbilical board
 - [radio-linux-ground](https://github.com/S2outh/radio-linux-ground) 
+- [umbilical-linux](https://github.com/S2outh/umbilical-linux) CAN-NATS translation layer that emulates the functionality of the umbilical board
+- [.github](https://github.com/S2outh/.github) Automatic Organization Navigation Menu
 - [chell-tilestion-transcoder](https://github.com/S2outh/chell-tilestion-transcoder) Converting chell definition to the correct tilestion import format
 - [rocketlst-firmware](https://github.com/S2outh/rocketlst-firmware) 
 - [setup-probe-rs-action](https://github.com/S2outh/setup-probe-rs-action) Action to ensure probe-rs is installed on the runner
